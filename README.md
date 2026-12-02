@@ -91,6 +91,7 @@ LeetCode/
 | [0645-set-mismatch](https://github.com/ayuship678/Leetcode/tree/master/0645-set-mismatch) |
 | [0695-max-area-of-island](https://github.com/ayuship678/Leetcode/tree/master/0695-max-area-of-island) |
 | [0997-find-the-town-judge](https://github.com/ayuship678/Leetcode/tree/master/0997-find-the-town-judge) |
+| [1202-smallest-string-with-swaps](https://github.com/ayuship678/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/ayuship678/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ayuship678/Leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ayuship678/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -265,6 +266,7 @@ LeetCode/
 | [0645-set-mismatch](https://github.com/ayuship678/Leetcode/tree/master/0645-set-mismatch) |
 | [0677-map-sum-pairs](https://github.com/ayuship678/Leetcode/tree/master/0677-map-sum-pairs) |
 | [0997-find-the-town-judge](https://github.com/ayuship678/Leetcode/tree/master/0997-find-the-town-judge) |
+| [1202-smallest-string-with-swaps](https://github.com/ayuship678/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/ayuship678/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1436-destination-city](https://github.com/ayuship678/Leetcode/tree/master/1436-destination-city) |
 | [2747-count-zero-request-servers](https://github.com/ayuship678/Leetcode/tree/master/2747-count-zero-request-servers) |
@@ -296,6 +298,7 @@ LeetCode/
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ayuship678/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/ayuship678/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1092-shortest-common-supersequence](https://github.com/ayuship678/Leetcode/tree/master/1092-shortest-common-supersequence) |
+| [1202-smallest-string-with-swaps](https://github.com/ayuship678/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1436-destination-city](https://github.com/ayuship678/Leetcode/tree/master/1436-destination-city) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ayuship678/Leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ayuship678/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -354,6 +357,7 @@ LeetCode/
 | [0542-01-matrix](https://github.com/ayuship678/Leetcode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/ayuship678/Leetcode/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/ayuship678/Leetcode/tree/master/0695-max-area-of-island) |
+| [1202-smallest-string-with-swaps](https://github.com/ayuship678/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/ayuship678/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ayuship678/Leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ayuship678/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
@@ -403,6 +407,7 @@ LeetCode/
 | [0455-assign-cookies](https://github.com/ayuship678/Leetcode/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ayuship678/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0645-set-mismatch](https://github.com/ayuship678/Leetcode/tree/master/0645-set-mismatch) |
+| [1202-smallest-string-with-swaps](https://github.com/ayuship678/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayuship678/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/ayuship678/Leetcode/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1840-maximum-building-height](https://github.com/ayuship678/Leetcode/tree/master/1840-maximum-building-height) |
@@ -542,6 +547,7 @@ LeetCode/
 | [0385-mini-parser](https://github.com/ayuship678/Leetcode/tree/master/0385-mini-parser) |
 | [0547-number-of-provinces](https://github.com/ayuship678/Leetcode/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/ayuship678/Leetcode/tree/master/0695-max-area-of-island) |
+| [1202-smallest-string-with-swaps](https://github.com/ayuship678/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/ayuship678/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ayuship678/Leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ayuship678/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
@@ -657,6 +663,7 @@ LeetCode/
 | [0200-number-of-islands](https://github.com/ayuship678/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/ayuship678/Leetcode/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/ayuship678/Leetcode/tree/master/0695-max-area-of-island) |
+| [1202-smallest-string-with-swaps](https://github.com/ayuship678/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/ayuship678/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ayuship678/Leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ayuship678/Leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
