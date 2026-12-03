@@ -358,6 +358,7 @@ LeetCode/
 | [0547-number-of-provinces](https://github.com/ayuship678/Leetcode/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/ayuship678/Leetcode/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/ayuship678/Leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ayuship678/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/ayuship678/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ayuship678/Leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ayuship678/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
@@ -548,6 +549,7 @@ LeetCode/
 | [0547-number-of-provinces](https://github.com/ayuship678/Leetcode/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/ayuship678/Leetcode/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/ayuship678/Leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ayuship678/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/ayuship678/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ayuship678/Leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ayuship678/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
@@ -693,6 +695,7 @@ LeetCode/
 | ------- |
 | [0547-number-of-provinces](https://github.com/ayuship678/Leetcode/tree/master/0547-number-of-provinces) |
 | [0997-find-the-town-judge](https://github.com/ayuship678/Leetcode/tree/master/0997-find-the-town-judge) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ayuship678/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/ayuship678/Leetcode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1791-find-center-of-star-graph](https://github.com/ayuship678/Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/ayuship678/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
@@ -727,6 +730,7 @@ LeetCode/
 ## Directed Acyclic Graph
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ayuship678/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/ayuship678/Leetcode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 ## Least Common Multiple
 |  |
@@ -744,4 +748,8 @@ LeetCode/
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/ayuship678/Leetcode/tree/master/1201-ugly-number-iii) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ayuship678/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
