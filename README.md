@@ -253,6 +253,7 @@ LeetCode/
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/ayuship678/Leetcode/tree/master/0089-gray-code) |
+| [0319-bulb-switcher](https://github.com/ayuship678/Leetcode/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/ayuship678/Leetcode/tree/master/0415-add-strings) |
 | [0458-poor-pigs](https://github.com/ayuship678/Leetcode/tree/master/0458-poor-pigs) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ayuship678/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -820,4 +821,8 @@ LeetCode/
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ayuship678/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ayuship678/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
