@@ -206,6 +206,7 @@ LeetCode/
 | [0187-repeated-dna-sequences](https://github.com/ayuship678/Leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0526-beautiful-arrangement](https://github.com/ayuship678/Leetcode/tree/master/0526-beautiful-arrangement) |
 | [0645-set-mismatch](https://github.com/ayuship678/Leetcode/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/ayuship678/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ayuship678/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2920-maximum-points-after-collecting-coins-from-all-nodes](https://github.com/ayuship678/Leetcode/tree/master/2920-maximum-points-after-collecting-coins-from-all-nodes) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/ayuship678/Leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -257,6 +258,7 @@ LeetCode/
 | [0415-add-strings](https://github.com/ayuship678/Leetcode/tree/master/0415-add-strings) |
 | [0458-poor-pigs](https://github.com/ayuship678/Leetcode/tree/master/0458-poor-pigs) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ayuship678/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/ayuship678/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/ayuship678/Leetcode/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
 | [1201-ugly-number-iii](https://github.com/ayuship678/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ayuship678/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -392,6 +394,7 @@ LeetCode/
 | [0433-minimum-genetic-mutation](https://github.com/ayuship678/Leetcode/tree/master/0433-minimum-genetic-mutation) |
 | [0542-01-matrix](https://github.com/ayuship678/Leetcode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/ayuship678/Leetcode/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/ayuship678/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/ayuship678/Leetcode/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/ayuship678/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ayuship678/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -592,6 +595,7 @@ LeetCode/
 | [0257-binary-tree-paths](https://github.com/ayuship678/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0385-mini-parser](https://github.com/ayuship678/Leetcode/tree/master/0385-mini-parser) |
 | [0547-number-of-provinces](https://github.com/ayuship678/Leetcode/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/ayuship678/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/ayuship678/Leetcode/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/ayuship678/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ayuship678/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
