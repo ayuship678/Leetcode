@@ -275,6 +275,7 @@ LeetCode/
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/ayuship678/Leetcode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ayuship678/Leetcode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3886-sum-of-sortable-integers](https://github.com/ayuship678/Leetcode/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/ayuship678/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -347,6 +348,7 @@ LeetCode/
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ayuship678/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ayuship678/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ayuship678/Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/ayuship678/Leetcode/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ayuship678/Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/ayuship678/Leetcode/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
@@ -680,6 +682,7 @@ LeetCode/
 | [3360-stone-removal-game](https://github.com/ayuship678/Leetcode/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ayuship678/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/ayuship678/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/ayuship678/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
